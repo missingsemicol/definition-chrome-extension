@@ -1,0 +1,20 @@
+{
+    "manifest_version": 3,
+    "name": "Definitions",
+    "version": "1.0",
+    "description": "Custom tooltip for definitions",
+    "permissions": ["activeTab"],
+    "content_scripts": [
+        {
+            "matches":["<all_urls>"],
+            "js": ["content.js"],
+            "css": ["styles.css"]
+        }
+    ],
+    "web_accessible_resources": [
+        {
+            "resources": ["tooltip.html"],
+            "matches": ["<all_urls>"]
+        }
+    ]
+}
